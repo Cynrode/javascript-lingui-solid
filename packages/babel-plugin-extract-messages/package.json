@@ -46,7 +46,8 @@
   ],
   "scripts": {
     "build": "rimraf ./dist && unbuild",
-    "stub": "unbuild --stub"
+    "stub": "unbuild --stub",
+    "prepare": "rimraf ./dist && unbuild"
   },
   "files": [
     "LICENSE",
